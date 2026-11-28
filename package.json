@@ -1,6 +1,6 @@
 {
   "name": "magic-hour-webflow",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "scripts": {
     "dev": "concurrently \"npx --yes @webflow/webflow-cli@2.8.0 extension serve --skip-update-check\" \"npm run watch-webpack\"",
     "build": "npm run build-webpack && npx --yes @webflow/webflow-cli@2.8.0 extension bundle --skip-update-check",
