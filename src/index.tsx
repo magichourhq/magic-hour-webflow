@@ -38,6 +38,7 @@ const apiRequest = async <T,>(
       Authorization: `Bearer ${apiKey}`,
       "Content-Type": "application/json",
       ...init?.headers,
+      "X-MagicHour-Source": "webflow",
     },
   });
 
