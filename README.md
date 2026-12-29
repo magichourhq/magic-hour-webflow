@@ -14,7 +14,9 @@ The API key stays in React memory for the current extension session. It is sent 
 
 ## Development
 
-Requirements: Node.js 16.20 or later, a registered Webflow App with the Designer Extension capability, and a Webflow test site.
+Use Node.js 24 or later. If you're on Node.js 22, use 22.13.0 or later for the Webflow CLI.
+
+To open the extension in Designer, you'll need a registered Webflow App with the Designer Extension capability and a Webflow test site.
 
 ```bash
 npm install
